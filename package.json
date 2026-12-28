@@ -1,0 +1,27 @@
+{
+  "name": "secret-redact-pipe",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ Unix pipe CLI & library that redacts API keys, JWTs, Bearer tokens, DB URLs, and private keys before pasting logs or .env files into Claude Code, Cursor, or bug reports.",
+  "type": "module",
+  "main": "./src/redactor.mjs",
+  "bin": {
+    "secret-redact-pipe": "./bin/redact.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/redactor.test.mjs"
+  },
+  "keywords": [
+    "secret-redaction",
+    "log-sanitizer",
+    "env-example",
+    "claude-code",
+    "cursor",
+    "security",
+    "cli",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
